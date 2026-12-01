@@ -8,6 +8,8 @@
 <title>Creative Portfolio | Makayla Calhoun</title>
 <link href="css/styles.css" rel="stylesheet"/>
 <style>
+    #work .home-featured .project-card:first-child { grid-column: auto; }
+    #work .home-featured .project-card .project-art { height: clamp(220px, 30vw, 340px); }
     /* Targeted responsive fixes; original site styling stays in css/styles.css */
     .project-card .project-actions {
       display: flex;
@@ -118,9 +120,9 @@
 <section class="section" id="work">
 <div class="section-heading">
 <div><p class="eyebrow">Selected work / 2026</p><h2>Work that speaks<br/>for itself.</h2></div>
-<p>Three different worlds, one approach: make it beautiful, make it useful, and make it matter.</p>
+<p>Two different worlds, one approach: make it beautiful, make it useful, and make it matter.</p>
 </div>
-<div class="project-grid">
+<div class="project-grid home-featured">
 <article class="project-card reveal">
 <a aria-label="Open LUMIÈRE" href="case-lumiere.html"><div class="project-art actual-preview"><img alt="LUMIÈRE actual project screenshot" src="img/lumiere-screenshot.png"/></div></a>
 <p class="project-meta">01 / Brand identity / Web design / Interaction</p>
@@ -141,16 +143,7 @@
 <a class="case-text-link" href="case-operations.html">Behind the project <span aria-hidden="true" class="link-arrow">↗︎</span></a>
 </div>
 </article>
-<article class="project-card reveal">
-<a aria-label="Open The Velvet Table" href="case-velvet.html"><div class="project-art actual-preview"><img alt="The Velvet Table actual project screenshot" src="img/velvet-screenshot.png"/></div></a>
-<p class="project-meta">03 / Hospitality / Web development / UX</p>
-<h3>The Velvet Table</h3>
-<p class="project-desc">A luxury fine-dining concept featuring an interactive menu, atmospheric visuals, and a carefully designed digital experience.</p>
-<div class="project-actions">
-<a class="text-link" href="case-velvet.html">View project ↗</a>
-<a class="case-text-link" href="case-velvet.html">Behind the project <span aria-hidden="true" class="link-arrow">↗︎</span></a>
-</div>
-</article>
+
 </div>
 <div class="buttons"><a class="button outline" href="projects.html">See all projects <span aria-hidden="true" class="link-arrow">↗︎</span></a></div>
 </section>
