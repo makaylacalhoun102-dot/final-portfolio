@@ -10,3 +10,12 @@
 .canva-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.canva-card{min-width:0}.canva-preview{display:block;background:#eee5df;overflow:hidden;aspect-ratio:4/3}.canva-preview img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.canva-preview:hover img{transform:scale(1.035)}.canva-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:35px 0 70px}.canva-gallery figure{margin:0;background:#eee6df}.canva-gallery img{width:100%;height:auto;display:block}.canva-gallery figcaption{font-size:12px;color:var(--muted);padding:12px 4px}.canva-gallery .wide{grid-column:1/-1}.canva-home{max-width:1240px;margin:auto;padding-left:6%;padding-right:6%}@media(max-width:700px){.canva-grid,.canva-gallery{grid-template-columns:1fr}.canva-gallery .wide{grid-column:auto}}
 
 .actual-preview{background:#f5f0eb!important;height:auto!important;aspect-ratio:16/9;overflow:hidden}.actual-preview img{width:100%;height:100%;object-fit:contain;display:block}.canva-gallery img{max-width:100%;height:auto}.case-meta{overflow-wrap:anywhere}@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Final portfolio peer-review refinements */
+.project-meta,.case-meta{font-size:14px;font-weight:600;letter-spacing:.065em;line-height:1.6;color:#754354}
+.links{font-size:16px;font-weight:600}
+.links a{padding:10px 2px;line-height:1.4}
+.links .active{color:#754354;text-decoration:underline;text-underline-offset:6px}
+.menu-toggle{font:600 15px 'DM Sans',sans-serif;color:var(--ink);min-height:44px}
+a:focus-visible,button:focus-visible{outline:2px solid #754354;outline-offset:4px}
+@media(max-width:800px){.links{gap:8px}.links a{display:block;width:100%;min-height:44px;padding:12px 0}.nav{min-width:0}.logo{font-size:clamp(18px,4.5vw,23px)}}
